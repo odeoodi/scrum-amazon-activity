@@ -1,0 +1,47 @@
+Most important users:
+
+Shoppers (Consumers) – the everyday people who buy things.
+Sellers (Third-party merchants) – individuals and companies selling through Amazon Marketplace.
+Prime Members – subscribers who pay for perks like free shipping, Prime Video, and exclusive deals.
+Logistics Partners – delivery drivers, warehouse workers, and third-party carriers that fulfill orders.
+Content Consumers – people using Amazon for streaming (Prime Video, Kindle, Audible, Music).
+
+
+User stories:
+
+1. Shoppers (Consumers)
+As a shopper, I want to easily compare products, so that I can choose the best option for my budget.
+As a shopper, I want fast and reliable delivery, so that I don’t have to wait long for essentials.
+As a shopper, I want trustworthy reviews, so that I feel confident in my purchase.
+As a shopper, I want personalized recommendations, so that I can discover products I might like.
+As a shopper, I want secure payment options, so that I know my money and data are safe.
+
+
+2. Sellers (Third-party merchants)
+As a seller, I want an easy way to list my products, so that I can quickly start selling.
+As a seller, I want insights into my sales data, so that I can make better inventory decisions.
+As a seller, I want access to Amazon’s advertising tools, so that I can promote my products effectively.
+As a seller, I want reliable logistics (FBA, shipping), so that my customers receive items on time.
+As a seller, I want clear policies on returns, so that I can manage customer expectations fairly.
+
+3. Prime Members
+As a Prime member, I want free 1–2 day shipping, so that I can get what I need quickly.
+As a Prime member, I want access to exclusive deals, so that I feel rewarded for my subscription.
+As a Prime member, I want to stream movies and TV, so that I get more entertainment value.
+As a Prime member, I want to share my membership benefits with family, so that everyone can enjoy it.
+As a Prime member, I want priority customer service, so that any issues I have get solved fast.
+
+4. Logistics Partners (Drivers, Warehouses, Carriers)
+As a driver, I want optimized delivery routes, so that I can save time and fuel.
+As a warehouse worker, I want clear picking instructions, so that I don’t make mistakes.
+As a third-party carrier, I want predictable shipment volumes, so that I can plan my resources.
+As a delivery partner, I want real-time tracking updates, so that customers know where their package is.
+As a logistics worker, I want fair wages and safe working conditions, so that I feel valued and secure.
+
+
+5. Content Consumers (Prime Video, Kindle, Audible, Music)
+As a Kindle user, I want my books synced across devices, so that I can read anywhere seamlessly.
+As a Prime Video user, I want high-quality streaming, so that I can enjoy shows without interruptions.
+As an Audible user, I want an easy way to manage credits, so that I can pick audiobooks I like.
+As a Music subscriber, I want curated playlists, so that I can easily discover new music.
+As a content consumer, I want parental controls, so that kids only see appropriate content.
